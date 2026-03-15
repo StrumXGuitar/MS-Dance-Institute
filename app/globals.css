@@ -1,0 +1,73 @@
+:root {
+  --bg: #eef2ff;
+  --panel: #ffffff;
+  --primary: #133b7a;
+  --accent: #f97316;
+  --text: #0f172a;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: linear-gradient(180deg, #eef2ff, #f8fafc);
+  color: var(--text);
+}
+
+a { color: inherit; text-decoration: none; }
+
+.container { width: min(1150px, 92%); margin: 0 auto; }
+.card {
+  background: var(--panel);
+  border-radius: 14px;
+  box-shadow: 0 6px 28px rgba(15, 23, 42, 0.08);
+  border: 1px solid #dbe3f8;
+}
+
+.topbar {
+  background: linear-gradient(90deg, #0c2f63, #1e3a8a);
+  color: #fff;
+  padding: 14px 0;
+}
+
+.grid { display: grid; gap: 16px; }
+.grid-4 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.grid-3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+
+.btn {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.btn-primary { background: linear-gradient(90deg, #2563eb, #1d4ed8); color: #fff; }
+.btn-accent { background: var(--accent); color: #fff; }
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-top: 4px;
+}
+label { font-size: 14px; color: #334155; }
+
+.section-title { margin: 0 0 10px; color: var(--primary); }
+.hero {
+  padding: 36px;
+  color: #fff;
+  background: linear-gradient(rgba(10, 34, 79, 0.8), rgba(10, 34, 79, 0.8)),
+    url('https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1600&q=80') center/cover;
+}
+
+.sidebar {
+  background: #0f2f63;
+  color: #e2e8f0;
+  padding: 16px;
+  min-height: 100vh;
+}
+
+@media (max-width: 768px) {
+  .hero { padding: 20px; }
+}
